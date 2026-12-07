@@ -1,0 +1,6 @@
+{
+  "name": "CanopyEdge — Crop Pest Detection Case Study",
+  "description": "Interactive architecture explorer and offline-first edge vision simulator for Case Study 9.2: Crop Pest Detection with Solar Camera Traps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
